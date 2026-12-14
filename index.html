@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Курьер по Новосибирску за 90 минут: цена до заказа, курьер на карте</title>
+<meta name="description" content="Учебный концепт лендинга пилота в Новосибирске: курьер от двери до двери за 90 минут, цена до заказа, курьер на карте. Для частных клиентов и бизнеса.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23FF4C00'/%3E%3Cpath d='M16 24l16-8 16 8v18l-16 8-16-8z' fill='none' stroke='%2321201F' stroke-width='5' stroke-linejoin='round'/%3E%3Cpath d='M16 24l16 8 16-8M32 32v18' fill='none' stroke='%2321201F' stroke-width='5'/%3E%3C/svg%3E">
+<meta property="og:title" content="Курьер по Новосибирску за 90 минут: цена до заказа">
+<meta property="og:description" content="Учебный концепт лендинга для пилотной кампании в Новосибирске.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap&subset=cyrillic" rel="stylesheet">
+<style>
+:root{
+  --ink:#21201F; --muted:#5C5B58; --bg:#F5F4F2; --white:#FFFFFF;
+  --accent:#FF4C00; --accent-dark:#D93F00; --sun:#FFD21F; --line:#E3E1DD;
+  --r:20px; --h:'Montserrat','Inter',system-ui,sans-serif; --t:'Inter',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:var(--t);font-size:17px;line-height:1.55;color:var(--ink);background:var(--bg);-webkit-text-size-adjust:100%}
+img,svg{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+section{padding:72px 0}
+h1,h2,h3{font-family:var(--h);line-height:1.15;letter-spacing:-.01em}
+h1{font-size:clamp(30px,4.2vw,48px);font-weight:800}
+h2{font-size:clamp(26px,3.4vw,38px);font-weight:700;margin-bottom:12px}
+h3{font-size:20px;font-weight:700;margin-bottom:8px}
+.lead{color:var(--muted);font-size:18px;max-width:640px;margin-bottom:36px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:14px 28px;border-radius:999px;border:0;font:600 17px var(--t);text-decoration:none;cursor:pointer;background:var(--accent);color:var(--ink);transition:background .15s,transform .15s}
+.btn:hover{background:#FF6A2B}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.btn.dark{background:var(--ink);color:#fff}.btn.dark:hover{background:#3a3937}
+.btn.ghost{background:transparent;border:2px solid var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#fff}
+/* demo banner */
+.demo{background:var(--ink);color:#fff;font-size:14px;text-align:center;padding:8px 16px}
+.demo b{color:var(--sun)}
+/* header */
+header{position:sticky;top:0;z-index:20;background:rgba(245,244,242,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:24px;min-height:68px}
+.logo{display:flex;align-items:center;gap:10px;font:800 19px var(--h);text-decoration:none}
+.logo i{width:32px;height:32px;border-radius:9px;background:var(--accent);display:grid;place-items:center}
+.logo i svg{width:20px;height:20px}
+nav{display:flex;gap:22px;margin-left:auto;font-size:15px;font-weight:500}
+nav a{text-decoration:none;padding:6px 0;border-bottom:2px solid transparent}
+nav a:hover{border-color:var(--accent)}
+.bar .btn{min-height:44px;padding:10px 20px;font-size:15px}
+/* hero */
+.hero{padding:56px 0 72px}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.tag{display:inline-block;background:var(--sun);font-weight:600;font-size:14px;padding:6px 14px;border-radius:999px;margin-bottom:20px}
+.hero h1 em{font-style:normal;background:linear-gradient(transparent 62%,var(--sun) 62%)}
+.hero p.sub{font-size:19px;color:var(--muted);margin:20px 0 30px;max-width:560px}
+.cta-row{display:flex;gap:14px;flex-wrap:wrap}
+.facts{display:flex;gap:22px;flex-wrap:wrap;margin-top:34px}
+.facts div{font-size:13px;color:var(--muted);max-width:150px}
+.facts b{display:block;font:800 24px var(--h);color:var(--ink)}
+.card{background:var(--white);border-radius:var(--r);padding:28px;border:1px solid var(--line)}
+.map{position:relative;background:#EAE8E3;border-radius:var(--r);min-height:380px;overflow:hidden;border:1px solid var(--line)}
+.map svg{width:100%;height:100%;position:absolute;inset:0}
+.pin{position:absolute;background:var(--white);border-radius:14px;padding:12px 16px;font-size:14px;box-shadow:0 8px 24px rgba(0,0,0,.12)}
+.pin b{display:block;font-size:16px}
+.pin.a{left:8%;top:10%}.pin.b{right:8%;bottom:12%}
+/* benefits */
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.ico{width:48px;height:48px;border-radius:14px;background:var(--sun);display:grid;place-items:center;margin-bottom:16px}
+.ico svg{width:26px;height:26px}
+.pain{font-size:14px;color:var(--muted);margin-bottom:10px;font-style:italic}
+.card p{color:var(--muted);font-size:16px}
+/* segments */
+.seg .price{font:800 28px var(--h);margin:14px 0 4px}
+.seg ul{list-style:none;margin:14px 0 22px}
+.seg li{padding-left:26px;position:relative;margin-bottom:8px;font-size:16px}
+.seg li:before{content:"";position:absolute;left:0;top:8px;width:12px;height:12px;border-radius:50%;background:var(--accent)}
+.seg .card{display:flex;flex-direction:column}.seg .card .btn{margin-top:auto}
+.note{font-size:13px;color:var(--muted)}
+/* calc */
+.dark-sec{background:var(--ink);color:#fff}
+.dark-sec .lead{color:#C9C7C3}
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+.calc .card{color:var(--ink)}
+label{display:block;font-weight:600;font-size:15px;margin:16px 0 6px}
+input[type=text],input[type=tel],select{width:100%;min-height:50px;padding:12px 16px;border:1.5px solid #9A9894;border-radius:14px;font:17px var(--t);background:#fff;color:var(--ink)}
+.chips{display:flex;gap:10px;flex-wrap:wrap}
+.chips input{position:absolute;opacity:0}
+.chips label{margin:0;padding:11px 18px;border:1.5px solid #9A9894;border-radius:999px;cursor:pointer;font-weight:500}
+.chips input:checked+label{background:var(--ink);color:#fff;border-color:var(--ink)}
+.chips input:focus-visible+label{outline:3px solid var(--accent);outline-offset:2px}
+.result{background:var(--sun);border-radius:var(--r);padding:28px;color:var(--ink)}
+.result .big{font:800 46px var(--h);margin:6px 0}
+.result p{color:#3b3a38;font-size:15px}
+/* steps */
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.step{counter-increment:s;position:relative;padding-top:56px}
+.step:before{content:counter(s);position:absolute;top:0;left:0;width:42px;height:42px;border-radius:50%;background:var(--accent);font:800 20px var(--h);display:grid;place-items:center}
+.step p{color:var(--muted);font-size:16px}
+/* trust */
+.nums{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-bottom:28px}
+.nums .card b{font:800 36px var(--h);display:block}
+.nums .card span{color:var(--muted);font-size:15px}
+.case{display:grid;grid-template-columns:1fr 1fr;gap:28px;background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:32px}
+.case blockquote{font-size:18px;border-left:4px solid var(--accent);padding-left:18px}
+/* faq */
+details{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:0;margin-bottom:12px}
+summary{cursor:pointer;list-style:none;padding:20px 56px 20px 24px;font:700 18px var(--h);position:relative}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";position:absolute;right:24px;top:50%;transform:translateY(-50%);font:600 28px var(--t)}
+details[open] summary:after{content:"–"}
+details p{padding:0 24px 22px;color:var(--muted)}
+/* lead form */
+.lead-sec{background:var(--accent)}
+.lead-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.lead-sec h2{color:var(--ink)}.lead-sec p.lead{color:#2c1a12}
+.check{display:flex;gap:12px;align-items:flex-start;font-size:14px;margin:18px 0;color:var(--ink)}
+.check input{width:22px;height:22px;margin-top:2px;flex:none;accent-color:var(--ink)}
+.err{color:#B00020;font-size:14px;margin:6px 0 12px;display:none}
+.err.on{display:block}
+/* footer */
+footer{background:var(--ink);color:#D8D6D2;padding:48px 0 32px;font-size:14px}
+footer .cols{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:32px;margin-bottom:28px}
+footer a{color:#fff}
+footer h4{color:#fff;font:700 16px var(--h);margin-bottom:10px}
+footer .legal{border-top:1px solid #4a4845;padding-top:20px;color:#B9B7B3}
+/* modal */
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.6);display:none;place-items:center;z-index:50;padding:20px}
+.modal.on{display:grid}
+.modal .box{background:#fff;border-radius:24px;padding:36px;max-width:520px;width:100%;max-height:88vh;overflow:auto}
+.modal h3{font-size:26px}
+.modal p{color:var(--muted);margin:10px 0 20px}
+/* responsive */
+@media (max-width:980px){
+  .grid4,.nums,.steps{grid-template-columns:repeat(2,1fr)}
+  .hero-grid,.calc,.lead-grid,.case{grid-template-columns:1fr}
+  .grid3{grid-template-columns:1fr}
+  nav{display:none}.bar .btn{margin-left:auto}
+  footer .cols{grid-template-columns:1fr}
+}
+@media (max-width:560px){
+  body{font-size:16px}
+  section{padding:48px 0}.hero{padding:32px 0 48px}
+  .wrap{padding:0 18px}
+  .grid4,.nums,.steps{grid-template-columns:1fr}
+  .btn{width:100%}.bar .btn{width:auto;padding:10px 16px}
+  .logo span{font-size:16px;white-space:nowrap}
+  .bar .btn{white-space:nowrap;font-size:14px}
+  .bar{gap:12px}
+  .map{min-height:260px}
+  .result .big{font-size:38px}
+}
+</style>
+</head>
+<body>
+<div class="demo" role="note"><b>Учебный проект.</b> Концепт посадочной страницы для пилотной кампании в Новосибирске (НГТУ, ФБИ-51). Не является официальным сайтом Яндекс Доставки; цены, форма и промокоды — демонстрационные.</div>
+
+<header>
+ <div class="wrap bar">
+  <a class="logo" href="#top" aria-label="На главную"><i><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 22l20-10 20 10v22l-20 10-20-10z" fill="none" stroke="#21201F" stroke-width="6" stroke-linejoin="round"/><path d="M12 22l20 10 20-10M32 32v22" fill="none" stroke="#21201F" stroke-width="6"/></svg></i><span>Курьер НСК</span></a>
+  <nav aria-label="Основное меню">
+   <a href="#benefits">Преимущества</a><a href="#tariffs">Тарифы</a><a href="#calc">Калькулятор</a><a href="#how">Как это работает</a><a href="#faq">Вопросы</a><a href="#contacts">Контакты</a>
+  </nav>
+  <a class="btn" href="#calc">Рассчитать стоимость</a>
+ </div>
+</header>
+
+<main id="top">
+<!-- 1. HERO -->
+<section class="hero">
+ <div class="wrap hero-grid">
+  <div>
+   <span class="tag">Новосибирск · пилот на 6 месяцев</span>
+   <h1>Отправьте вещь по Новосибирску <em>за 90 минут</em> — цена известна до заказа</h1>
+   <p class="sub">Курьер заберёт и привезёт от двери до двери, а вы увидите его на карте. Без поездки в пункт выдачи и звонков «где мой заказ?».</p>
+   <div class="cta-row">
+    <a class="btn" href="#calc">Рассчитать стоимость</a>
+    <a class="btn ghost" href="#request">Подключить бизнес</a>
+   </div>
+   <div class="facts">
+    <div><b>90 мин</b>среднее время по городу*</div>
+    <div><b>0 ₽</b>скрытых платежей: цена до заказа</div>
+    <div><b>24/7</b>поддержка в чате приложения</div>
+   </div>
+   <p class="note" style="margin-top:14px">*Целевой ориентир пилотной кампании, не гарантия. Время зависит от загрузки курьеров и погоды.</p>
+  </div>
+  <div class="map" role="img" aria-label="Схема маршрута курьера по городу: точка А — забор, точка Б — доставка">
+   <svg viewBox="0 0 400 380" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <g stroke="#fff" stroke-width="14" fill="none" stroke-linecap="round"><path d="M-10 90 L160 120 L420 60"/><path d="M60 -10 L110 200 L90 400"/><path d="M-10 300 L240 260 L420 320"/><path d="M280 -10 L300 400"/></g>
+    <path d="M70 70 C150 90 160 210 230 240 S330 300 330 300" stroke="#21201F" stroke-width="5" stroke-dasharray="2 12" stroke-linecap="round" fill="none"/>
+    <circle cx="70" cy="70" r="11" fill="#fff" stroke="#21201F" stroke-width="5"/>
+    <circle cx="330" cy="300" r="11" fill="#FF4C00" stroke="#21201F" stroke-width="5"/>
+    <circle cx="205" cy="190" r="16" fill="#FFD21F" stroke="#21201F" stroke-width="5"/>
+   </svg>
+   <div class="pin a"><b>Забрать: ул. Ленина</b>курьер уже едет</div>
+   <div class="pin b"><b>Привезти: Академгородок</b>≈ 90 мин · цена зафиксирована</div>
+  </div>
+ </div>
+</section>
+
+<!-- 2. BENEFITS -->
+<section id="benefits" style="background:var(--white)">
+ <div class="wrap">
+  <h2>Четыре причины не ехать в пункт выдачи</h2>
+  <p class="lead">Каждое преимущество отвечает на конкретную боль клиентов, выявленную в аватарах целевой аудитории.</p>
+  <div class="grid4">
+   <article class="card" style="background:var(--bg)"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#21201F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8M5 10v10h14V10"/></svg></div><p class="pain">«Не хочу ехать в ПВЗ после работы»</p><h3>От двери до двери</h3><p>Курьер забирает у вас и вручает адресату лично. Сегодня, а не через 7–10 дней.</p></article>
+   <article class="card" style="background:var(--bg)"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#21201F" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><p class="pain">«Где мой заказ? Придётся звонить курьеру»</p><h3>Курьер на карте</h3><p>Статус и маршрут видны онлайн, уведомления приходят сами. Звонить не нужно.</p></article>
+   <article class="card" style="background:var(--bg)"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#21201F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16v10H4zM4 11h16M8 15h3"/></svg></div><p class="pain">«Доставка дороже самой вещи», «сюрпризы в чеке»</p><h3>Цена до заказа</h3><p>Стоимость фиксируется на этапе расчёта. Для лёгких отправлений есть пеший курьер — дешевле авто.</p></article>
+   <article class="card" style="background:var(--bg)"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#21201F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="3"/><path d="M11 18h2"/></svg></div><p class="pain">«Искать и скачивать ещё один сервис»</p><h3>Заказ в приложении</h3><p>Оформление занимает около 30 секунд в приложении, которое уже установлено у большинства горожан.</p></article>
+  </div>
+ </div>
+</section>
+
+<!-- 3. TARIFFS / SEGMENTS -->
+<section id="tariffs">
+ <div class="wrap seg">
+  <h2>Выберите формат под вашу задачу</h2>
+  <p class="lead">Три сценария из сегментов аудитории: частные клиенты, студенты и бизнес.</p>
+  <div class="grid3">
+   <article class="card">
+    <h3>Для дома и семьи</h3><p>Ключи, документы, забытые вещи, подарки близким.</p>
+    <div class="price">от 190 ₽*</div><div class="note">пеший курьер или авто</div>
+    <ul><li>Забор и вручение лично в руки</li><li>Цена видна сразу</li><li>Чат с курьером в приложении</li></ul>
+    <a class="btn" href="#calc">Рассчитать стоимость</a>
+   </article>
+   <article class="card">
+    <h3>Для студентов</h3><p>Конспекты, зарядка, посылка другу — дешевле, чем такси.</p>
+    <div class="price">–20% на 1-й заказ*</div><div class="note">по демо-промокоду STUDENT</div>
+    <ul><li>Пеший тариф для лёгких вещей</li><li>Оплата картой в приложении</li><li>Первая доставка со скидкой</li></ul>
+    <a class="btn" href="#calc">Получить скидку</a>
+   </article>
+   <article class="card">
+    <h3>Для бизнеса и блогеров</h3><p>Доставка заказов покупателям в день покупки без своих курьеров.</p>
+    <div class="price">индивидуально</div><div class="note">личный кабинет и API</div>
+    <ul><li>Личный кабинет и закрывающие документы</li><li>Интеграция с CMS и маркетплейсами</li><li>Персональный менеджер</li></ul>
+    <a class="btn dark" href="#request">Оставить заявку</a>
+   </article>
+  </div>
+  <p class="note" style="margin-top:16px">*Цены и скидки на странице условные, для демонстрации учебного проекта.</p>
+ </div>
+</section>
+
+<!-- 4. CALCULATOR -->
+<section id="calc" class="dark-sec">
+ <div class="wrap">
+  <h2>Рассчитайте стоимость за 3 шага</h2>
+  <p class="lead">Мини-квиз покажет ориентировочную цену и подведёт к заказу. Расчёт демонстрационный.</p>
+  <div class="calc">
+   <form class="card" id="calcForm" novalidate>
+    <label for="zone">1. Куда везём?</label>
+    <select id="zone"><option value="0">В пределах одного района</option><option value="1" selected>Между районами города</option><option value="2">Левый ↔ правый берег</option><option value="3">Академгородок / пригород</option></select>
+    <label>2. Как доставить?</label>
+    <div class="chips" role="radiogroup" aria-label="Способ доставки">
+     <span><input type="radio" name="mode" id="m1" value="foot" checked><label for="m1">Пеший курьер</label></span>
+     <span><input type="radio" name="mode" id="m2" value="car"><label for="m2">Легковой авто</label></span>
+     <span><input type="radio" name="mode" id="m3" value="van"><label for="m3">Грузовой</label></span>
+    </div>
+    <label for="size">3. Что отправляем?</label>
+    <select id="size"><option value="0">Документы, ключи, мелочи</option><option value="1" selected>Посылка до 5 кг</option><option value="2">Коробка до 20 кг</option></select>
+   </form>
+   <div class="result" aria-live="polite">
+    <p><b>Ориентировочная стоимость</b></p>
+    <div class="big" id="price">—</div>
+    <p id="time">Выберите параметры</p>
+    <p style="margin:16px 0 20px">Цена зафиксируется до подтверждения заказа. Курьер будет виден на карте.</p>
+    <a class="btn dark" href="#request">Оформить заявку</a>
+    <p class="note" style="margin-top:14px;color:#3b3a38">Демо-расчёт: итоговые тарифы определяет оператор сервиса.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- 5. HOW -->
+<section id="how">
+ <div class="wrap">
+  <h2>Как это работает</h2>
+  <p class="lead">Четыре шага от заявки до вручения. Весь путь клиента виден в приложении.</p>
+  <div class="steps">
+   <div class="step"><h3>Укажите адреса</h3><p>Откуда забрать и куда отвезти. Расчёт занимает несколько секунд.</p></div>
+   <div class="step"><h3>Увидьте цену</h3><p>Стоимость и время известны до заказа. Выберите пеший курьер или авто.</p></div>
+   <div class="step"><h3>Следите на карте</h3><p>Курьер едет к вам, статусы приходят в уведомлениях и чате.</p></div>
+   <div class="step"><h3>Получатель принимает</h3><p>Вручение лично в руки. Для бизнеса — закрывающие документы.</p></div>
+  </div>
+ </div>
+</section>
+
+<!-- 6. TRUST -->
+<section id="trust" style="background:var(--white)">
+ <div class="wrap">
+  <h2>Почему этому можно доверять</h2>
+  <p class="lead">Блок доверия опирается на данные проекта: бизнес-модель сервиса и плановые показатели пилота.</p>
+  <div class="nums">
+   <div class="card" style="background:var(--bg)"><b>24/7</b><span>поддержка и уведомления о статусе заказа</span></div>
+   <div class="card" style="background:var(--bg)"><b>API + CMS</b><span>интеграции для интернет-магазинов</span></div>
+   <div class="card" style="background:var(--bg)"><b>Плюс</b><span>баллы кэшбэка за заказы в экосистеме</span></div>
+   <div class="card" style="background:var(--bg)"><b>480+</b><span>новых клиентов — цель пилота на 6 месяцев</span></div>
+  </div>
+  <div class="case">
+   <div><h3>Сценарий для бизнеса (иллюстрация)</h3><p class="note" style="margin-bottom:12px">Сценарий из контент-плана проекта, не реальный отзыв. Реальные кейсы и отзывы будут добавлены после запуска пилота.</p>
+   <p style="color:var(--muted)">Цветочный магазин в Новосибирске получает заказы в предновогодний пик. Своих курьеров нет, а покупатель ждёт букет в день заказа.</p></div>
+   <blockquote>Подключить доставку к магазину можно за три шага: личный кабинет, интеграция с CMS, закрывающие документы раз в месяц.</blockquote>
+  </div>
+ </div>
+</section>
+
+<!-- 7. FAQ -->
+<section id="faq">
+ <div class="wrap" style="max-width:860px">
+  <h2>Частые вопросы</h2>
+  <p class="lead">Отвечаем на сомнения, которые чаще всего мешают оформить первый заказ.</p>
+  <details><summary>Сколько стоит доставка и можно ли узнать цену заранее?</summary><p>Да. Стоимость рассчитывается до заказа и не меняется после подтверждения. Для лёгких отправлений доступен пеший курьер — он дешевле авто.</p></details>
+  <details><summary>А если курьер опоздает?</summary><p>Статус и положение курьера видны на карте, а в чате можно уточнить детали. В пиковые часы и сильные морозы сроки могут увеличиваться — об этом мы сообщаем заранее.</p></details>
+  <details><summary>Что нельзя отправлять?</summary><p>Запрещены опасные, скоропортящиеся без упаковки и ценные вещи без оценки. Полный список приводится в правилах сервиса при оформлении заказа.</p></details>
+  <details><summary>Как подключить доставку интернет-магазину?</summary><p>Оставьте заявку ниже: менеджер свяжется с вами, поможет создать личный кабинет и подключить API или плагин для вашей CMS.</p></details>
+  <details><summary>Безопасны ли мои персональные данные?</summary><p>Мы собираем только имя и контакт для связи по заявке и обрабатываем их по ФЗ-152 после вашего согласия. Подробности — в <a href="#" data-open="policy">политике конфиденциальности</a>.</p></details>
+ </div>
+</section>
+
+<!-- 8. LEAD FORM -->
+<section id="request" class="lead-sec">
+ <div class="wrap lead-grid">
+  <div><h2>Оставьте заявку — перезвоним в течение 15 минут</h2><p class="lead">Расскажем, как подключить доставку для дома или бизнеса, и подберём тариф.</p></div>
+  <form class="card" id="leadForm" novalidate>
+   <label for="name" style="margin-top:0">Имя</label>
+   <input type="text" id="name" name="name" autocomplete="name" placeholder="Как к вам обращаться" required>
+   <label for="phone">Телефон</label>
+   <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="+7 ___ ___-__-__" required>
+   <div class="err" id="fieldErr">Укажите имя и телефон (не менее 10 цифр).</div>
+   <label for="who">Кто вы?</label>
+   <select id="who"><option>Частный клиент</option><option>Студент</option><option>Интернет-магазин / бизнес</option><option>Блогер / самозанятый</option></select>
+   <div class="check"><input type="checkbox" id="agree" required><label for="agree" style="margin:0;font-weight:400">Я согласен(на) на обработку персональных данных в соответствии с <a href="#" data-open="policy">Политикой конфиденциальности</a> (ФЗ-152).</label></div>
+   <div class="err" id="agreeErr">Для отправки необходимо согласие на обработку персональных данных.</div>
+   <button class="btn dark" type="submit" style="width:100%">Отправить заявку</button>
+  </form>
+ </div>
+</section>
+</main>
+
+<footer id="contacts">
+ <div class="wrap">
+  <div class="cols">
+   <div><h4>Курьер НСК</h4><p>Учебный концепт лендинга для пилотной digital-кампании Яндекс Доставки в Новосибирске. Работа выполнена в рамках дисциплины «Цифровой маркетинг».</p></div>
+   <div><h4>Контакты</h4><p>Новосибирск<br>Email: <a href="mailto:demo@example.com">demo@example.com</a> (демо)<br>Режим работы: 24/7 (по концепту)</p></div>
+   <div><h4>Документы</h4><p><a href="#" data-open="policy">Политика конфиденциальности</a><br><a href="#top">Наверх</a></p></div>
+  </div>
+  <div class="legal">Учебный проект: ИНН/ОГРН не указываются, коммерческого предложения не содержит. НГТУ, Факультет бизнеса, группа ФБИ-51. Названия «Яндекс», «Яндекс Go» и «Яндекс Доставка» принадлежат их правообладателям и используются в учебных целях для описания объекта исследования. © 2026.</div>
+ </div>
+</footer>
+
+<!-- Thank you -->
+<div class="modal" id="thanks" role="dialog" aria-modal="true" aria-labelledby="thTitle"><div class="box">
+ <h3 id="thTitle">Спасибо, заявка принята!</h3>
+ <p>Менеджер свяжется с вами в течение 15 минут в рабочее время. Это демонстрационная форма: данные никуда не отправляются.</p>
+ <button class="btn" data-close>Понятно</button>
+</div></div>
+<!-- Policy -->
+<div class="modal" id="policy" role="dialog" aria-modal="true" aria-labelledby="polTitle"><div class="box">
+ <h3 id="polTitle">Политика конфиденциальности</h3>
+ <p><b>Оператор:</b> учебный проект НГТУ, группа ФБИ-51 (демонстрационная версия).</p>
+ <p><b>Какие данные:</b> имя и номер телефона, которые вы указываете в форме.</p>
+ <p><b>Зачем:</b> чтобы связаться с вами по заявке. Данные не передаются третьим лицам.</p>
+ <p><b>Правовая основа:</b> ваше согласие по ст. 9 Федерального закона № 152-ФЗ «О персональных данных». Согласие можно отозвать, написав на контактный адрес.</p>
+ <p><b>Срок хранения:</b> до достижения цели обработки, не дольше срока проведения учебного проекта. В этой демо-версии данные не сохраняются.</p>
+ <button class="btn" data-close>Закрыть</button>
+</div></div>
+
+<script>
+(function(){
+ var $=function(s,c){return (c||document).querySelector(s)};
+ // calculator (demo)
+ var base=[190,260,340,420], mode={foot:0,car:90,van:420}, size=[0,40,160], mins=[45,70,90,120];
+ function calc(){
+  var z=+$('#zone').value, m=document.querySelector('input[name=mode]:checked').value, s=+$('#size').value;
+  if(m==='foot'&&s===2){$('#price').textContent='Нужен авто';$('#time').textContent='Для коробки до 20 кг выберите авто или грузовой.';return}
+  var p=base[z]+mode[m]+size[s]; if(m==='foot')p-=40;
+  $('#price').textContent='≈ '+p+' ₽';
+  $('#time').textContent='Время в пути: около '+(mins[z]+(m==='van'?20:0))+' мин';
+ }
+ document.getElementById('calcForm').addEventListener('change',calc);calc();
+ // modals
+ function open(id){var m=document.getElementById(id);m.classList.add('on');$('.btn',m).focus()}
+ function closeAll(){document.querySelectorAll('.modal.on').forEach(function(m){m.classList.remove('on')})}
+ document.addEventListener('click',function(e){
+  var o=e.target.closest('[data-open]');if(o){e.preventDefault();open(o.dataset.open)}
+  if(e.target.closest('[data-close]')||e.target.classList.contains('modal'))closeAll();
+ });
+ document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll()});
+ // lead form with 152-FZ checkbox
+ document.getElementById('leadForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  var ok=true, digits=$('#phone').value.replace(/\D/g,'');
+  var fe=$('#fieldErr'), ae=$('#agreeErr');
+  if(!$('#name').value.trim()||digits.length<10){fe.classList.add('on');ok=false}else fe.classList.remove('on');
+  if(!$('#agree').checked){ae.classList.add('on');ok=false}else ae.classList.remove('on');
+  if(ok){this.reset();open('thanks')}
+ });
+})();
+</script>
+</body>
+</html>
